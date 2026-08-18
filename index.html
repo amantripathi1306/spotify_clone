@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>spotify clone</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="utility.css">
+</head>
+
+<body>
+  <header>
+    <div class="nav-bar">
+      <div class="left-section">
+        <i id="logo-icon" class="fa-brands fa-spotify logo-icon"></i>
+        <ul>
+          <li><i id="home-icon" class="fa-solid fa-house"></i></li>
+
+        </ul>
+        <div class="search-bar">
+          <i id="search-icon" class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" placeholder="What do you want to play?" />
+
+          <i class="fa-solid fa-box-archive"></i>
+        </div>
+      </div>
+
+      <div class="right-section">
+        <p class="premium">Premium Support Download</p>
+        <p class="divider">|</p>
+        <div class="install"><i class="fa-solid fa-circle-down"></i> Install App</div>
+        <div class="signup">Sign up</div>
+        <div class="login">Log in</div>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <div class="left">
+
+      <div class="library">
+        <div class="library-header">
+          <p> Your Library</p>
+          <i class="fa-solid fa-plus"></i>
+        </div>
+        <div class="create-playlist">
+          <div class="create-info">
+            <h4>Create your first playlist</h4>
+            <p>It's easy,we'll help you</p>
+            <div class="create">Create playlist</div>
+          </div>
+        </div>
+        <div class="create-playlist">
+          <div class="create-info">
+            <h4>Let's find some podcast to follow</h4>
+            <p>we'll keep you update on new episodes</p>
+            <div class="browse">Browse podcast</div>
+          </div>
+        </div>
+        <div class="footer-links">
+          <a href="#">Legal</a>
+          <a href="#">Safety & Privacy Center</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Cookies</a>
+          <a href="#">About Ads</a>
+          <a href="#">Accessibility</a>
+
+          <div class="cokkies">
+            <a href="#">Cookies</a>
+          </div>
+
+          <div class="language-selector">
+            <button>
+              <i class="fa-solid fa-globe"></i> English
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="right" class="scrollbar" id="scrollbar1">
+      <h2 class="heading">Trending Songs</h2>
+      <div class="trending-songs">
+        <div id="finding-her" class="card">
+          <div class="img"><img src="images/finding her img1.jpg" alt="finding her">
+            <h2>Finding Her</h2>
+            <p>Song - Khushagar</p>
+          </div>
+        </div>
+        <div id="ishq-hai" class="card">
+          <div class="img"><img src="images/ishq hai img2.jpg" alt="ishq hai">
+            <h2>Ishq Hai</h2>
+            <p>Song - Anurag Saikia</p>
+          </div>
+        </div>
+        <div id="tum-mere-ho" class="card">
+          <div class="img"><img src="images/jo tum mere ho img3.jpg" alt="jo tum mere ho">
+            <h2>Jo tum mere ho</h2>
+            <p>Song - Anuv Jain</p>
+          </div>
+        </div>
+        <div id="afsos" class="card">
+          <div class="img"><img src="images/afsos img4.jpg" alt="afsos">
+            <h2>Afsos</h2>
+            <p>Song - Anuv Jain</p>
+          </div>
+        </div>
+        <div id="paro" class="card">
+          <div class="img"><img src="images/paro img5.jpg" alt="paro">
+            <h2>Paro</h2>
+            <p>Song - Aditya Rikhari</p>
+          </div>
+        </div>
+        <div id="softly" class="card">
+          <div class="img"><img src="images/softly img6.jpg" alt="softly">
+            <h2>Softly</h2>
+            <p>Song - Karan Aujla</p>
+          </div>
+        </div>
+        <div id="sahiba" class="card">
+          <div class="img"><img src="images/sahiba img7.jpg" alt="sahiba">
+            <h2>Sahiba</h2>
+            <p>Song - Aditya Rikhari</p>
+          </div>
+        </div>
+        <div id="samjho-na" class="card">
+          <div class="img"><img src="images/samjho na img8.jpg" alt="samjho na">
+            <h2>Samjho Na</h2>
+            <p>Song - Aditya Rikhari</p>
+          </div>
+        </div>
+
+      </div>
+
+      <h2 class="heading"> Popular Artist</h2>
+      <div class="trending-songs">
+        <div class="card">
+          <div class="img-artist"><img src="images/arjit.webp" alt="">
+            <h2>Arijit Singh</h2>
+            <p>Artist</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="img-artist"><img src="images/ar.jpeg" alt="">
+            <h2>A.R. Rahman</h2>
+            <p>Artist</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="img-artist"><img src="images/karan.jpeg" alt="">
+            <h2>Karan Aujla</h2>
+            <p>Artist</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="img-artist"><img src="images/yoyo.webp" alt="">
+            <h2>Yo Yo Honey Singh</h2>
+            <p>Artist</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="img-artist"><img src="images/dilgit.jpeg" alt="">
+            <h2>Diljit Dosanjh</h2>
+            <p>Artist</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="img-artist"><img src="images/ap.jpeg" alt="">
+            <h2>AP Dhillon</h2>
+            <p>Artist</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="img-artist"><img src="images/king.jpeg" alt="">
+            <h2>King</h2>
+            <p>Airtist</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="img-artist"><img src="images/shubh.jpeg" alt="">
+            <h2>Shubh</h2>
+            <p>Artist</p>
+          </div>
+        </div>
+
+      </div>
+
+
+      <h2 class="heading">Popular English Songs</h2>
+      <div class="trending-songs">
+        <div id="starboy" class="card">
+          <div class="img"><img src="images/star boy.jpeg" alt="starboy">
+            <h2>Star boy</h2>
+            <p>Song - The Weekend</p>
+          </div>
+        </div>
+        <div id="middle-of-night" class="card">
+          <div class="img"><img src="images/middle of the night.jpeg" alt="middle-of-night">
+            <h2>Middle Of the Night</h2>
+            <p>Song - Elley Duhe </p>
+          </div>
+        </div>
+        <div id="blinding-lights" class="card">
+          <div class="img"><img src="images/blinnding lights.jpeg" alt="blinding-lights">
+            <h2>Blinding Lights</h2>
+            <p>Song - The Weekend</p>
+          </div>
+        </div>
+        <div id="heat-waves" class="card">
+          <div class="img"><img src="images/heat waves.jpeg" alt="heat-waves">
+            <h2>Heat Waves</h2>
+            <p>Song - Glass Animals</p>
+          </div>
+        </div>
+        <div id="levitating" class="card">
+          <div class="img"><img src="images/leviatating.jpeg" alt="levitating">
+            <h2>levitating</h2>
+            <p>Song - Dua Lipa</p>
+          </div>
+        </div>
+        <div id="call-me" class="card">
+          <div class="img"><img src="images/call me.jpeg" alt="call-me">
+            <h2>Montero</h2>
+            <p>Song - Lil Nas X</p>
+          </div>
+        </div>
+        <div id="shap-of-you" class="card">
+          <div class="img"><img src="images/shap of you.jpg" alt="shap-of-you">
+            <h2>Shap Of You</h2>
+            <p>Song - Ed Sheeran</p>
+          </div>
+        </div>
+        <div id="go-down-deh" class="card">
+          <div class="img"><img src="images/go down deh.jpeg" alt="go-down-deh">
+            <h2>Go Down Deh</h2>
+            <p>Song - Spice,Sean Paul</p>
+          </div>
+        </div>
+
+      </div>
+
+      <h2 class="heading">90s Best</h2>
+      <div class="trending-songs">
+        <div id="kuch-kuch" class="card">
+          <div class="img"><img src="images/kuch kuch hota hai.jpg" alt="kuch kuch ">
+            <h2>Kuch kuch Hota Hai</h2>
+            <p>Song - Udit Narayan</p>
+          </div>
+        </div>
+        <div id="baazigar" class="card">
+          <div class="img"><img src="images/baazigar.jpg" alt="baazigar">
+            <h2>Baazigar O Baazigar</h2>
+            <p>Song - Kumar Sanu</p>
+          </div>
+        </div>
+        <div id="chand-chupa" class="card">
+          <div class="img"><img src="images/chand chupa.webp" alt="chand chupa">
+            <h2>Chnd Chupa Badal mein</h2>
+            <p>Song - Udit Narayan</p>
+          </div>
+        </div>
+        <div id="tip-tip" class="card">
+          <div class="img"><img src="images/tip tip.webp" alt="tip-tip">
+            <h2>Tip Tip</h2>
+            <p>Song - </p>
+          </div>
+        </div>
+        <div id="tujhe-dekha-to" class="card">
+          <div class="img"><img src="images/tujhe dekha to.webp" alt="tujhe-dekha-to">
+            <h2>Tujhe Dekha To</h2>
+            <p>Song - Kumar Sanu</p>
+          </div>
+        </div>
+        <div id="chura-ke-dil" class="card">
+          <div class="img"><img src="images/chura ke dil mera.webp" alt="chura-ke-dil">
+            <h2>Chura Ke Dil Mera</h2>
+            <p>Song - Aditya Rikhari</p>
+          </div>
+        </div>
+        <div id="dil-to-pagal" class="card">
+          <div class="img"><img src="images/dil to pagal hai.webp" alt="dil-to-pagal">
+            <h2>Dil To Pagal Hai</h2>
+            <p>Song - Kumar Sanu</p>
+          </div>
+        </div>
+        <div id="phela-nasha" class="card">
+          <div class="img"><img src="images/phela nasha.webp" alt="phela-nasha">
+            <h2>Phela Nasha</h2>
+            <p>Song - Udit Narayan</p>
+          </div>
+        </div>
+
+      </div>
+
+
+
+      <footer class="footer">
+        <hr class="top">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h4>Company</h4>
+            <a href="#">About</a>
+            <a href="#">Jobs</a>
+            <a href="#">For the Record</a>
+          </div>
+
+          <div class="footer-section">
+            <h4>Communities</h4>
+            <a href="#">For Artists</a>
+            <a href="#">Developers</a>
+            <a href="#">Advertising</a>
+            <a href="#">Investors</a>
+            <a href="#">Vendors</a>
+          </div>
+
+          <div class="footer-section">
+            <h4>Useful links</h4>
+            <a href="#">Support</a>
+            <a href="#">Free Mobile App</a>
+            <a href="#">Popular by Country</a>
+          </div>
+
+          <div class="footer-section">
+            <h4>Spotify Plans</h4>
+            <a href="#">Premium Individual</a>
+            <a href="#">Premium Duo</a>
+            <a href="#">Premium Family</a>
+            <a href="#">Premium Student</a>
+            <a href="#">Spotify Free</a>
+          </div>
+
+          <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+          </div>
+        </div>
+
+        <hr />
+
+        <div class="footer-bottom">
+          <p>&copy; 2025 Spotify AB</p>
+        </div>
+      </footer>
+
+      <div class="music-bar">
+        <div class="icons">
+          <i id="backward" class="fa-solid fa-backward-step"></i>
+          <i id="play" class="fa-solid fa-play"></i>
+          <i id="forward" class="fa-solid fa-forward-step"></i>
+          <div class="timer">00:00</div>
+          <div class="seek"><input type="range" min="0" max="100"></div>
+          <div class="timer2">00:00</div>
+          <i id="volume" class="fa-solid fa-volume-high"></i>
+          <div class="volume"><input type="range" min="0" max="100"></div>
+
+
+        </div>
+      </div>
+    </div>
+    <script src="project.js"></script>
+</body>
+
+</html>
